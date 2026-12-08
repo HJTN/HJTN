@@ -19,7 +19,7 @@
         <ul>
             <li>'<b>42경산 본과정(Cadet)</b>' 활동 (2026.10 ~ 現)</li>
             <li>'<b>GDGoC KNU(6기)</b>' AI 분야 스터디 및 '<b>트래블 메이커(Travel Maker)</b>' 프로젝트 활동 (2026.09 ~ 現)</li>
-            <li>'<b>2026년 AWS ILT</b>' Cloud · Agentic AI 교육 및 '<b>아키메이트(ArchiMate)</b>' 프로젝트로 경진대회 참여</li>
+            <li>'<b>2026년 AWS ILT</b>' Cloud · Agentic AI 교육 및 경진대회 <b>🥉우수상</b> 수상</li>
             <li>'<b>2026 부산문화여고 AI 진로캠프</b>' 운영멘토 봉사 활동</li>
             <li>
                 '<b>✨학생 창업 유망팀 300+ (U300+)</b>' <b>최종 선발</b>, 기업가 마인드셋 및 창업 교육, 1:1 멘토링 수료
